@@ -1,0 +1,11 @@
+version: "3.9"
+services:
+  api:
+    build: .
+    image: cis-api:0.1.0
+    container_name: cis-api
+    env_file:
+      - .env
+    ports:
+      - "8080:8080"
+    restart: unless-stopped
